@@ -3,7 +3,7 @@
 # code: language=python tabSize=4
 #
 
-__version__ = "1.0.5"
+__version__ = "1.0.6"
 
 
 import argparse

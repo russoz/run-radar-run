@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.0.6 (2026-12-14)
+
+### Bug Fixes
+
+- **deps-dev**: Bump ruff ([#30](https://github.com/russoz/run-radar-run/pull/30),
+  [`60f5078`](https://github.com/russoz/run-radar-run/commit/60f5078a5a18dac183310d4e15b915e0c93eb1b7))
+
+
 ## v1.0.5 (2026-11-30)
 
 ### Bug Fixes
