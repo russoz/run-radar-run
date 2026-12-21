@@ -1,6 +1,15 @@
 # CHANGELOG
 
 
+## v1.0.7 (2026-12-21)
+
+### Bug Fixes
+
+- **deps**: Bump the python-dependencies group with 2 updates
+  ([#31](https://github.com/russoz/run-radar-run/pull/31),
+  [`9179180`](https://github.com/russoz/run-radar-run/commit/9179180c2ef0b0dedbbc6f490b83274b1423e3b1))
+
+
 ## v1.0.6 (2026-12-14)
 
 ### Bug Fixes
